@@ -7,3 +7,5 @@ build/
 # Pendo build tracking: generated runtime module and private build manifest
 web/src/pendo-build.js
 .pendo-build/
+# TypeScript build info written by `tsc -b`; keeps repeat builds clean
+*.tsbuildinfo
